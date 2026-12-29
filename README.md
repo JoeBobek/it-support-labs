@@ -1,3 +1,11 @@
+
+## Lab Index
+
+| Lab | Topic | Status |
+|---|---|---|
+| 001 | [File System Troubleshooting](labs/001-file-system-troubleshooting.md) | Simulation complete — practical testing pending |
+
+
 # IT Support Labs
 
 A hands-on technical portfolio documenting my journey into IT
