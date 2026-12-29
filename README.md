@@ -1,11 +1,3 @@
-
-## Lab Index
-
-| Lab | Topic | Status |
-|---|---|---|
-| 001 | [File System Troubleshooting](labs/001-file-system-troubleshooting.md) | Simulation complete — practical testing pending |
-
-
 # IT Support Labs
 
 A hands-on technical portfolio documenting my journey into IT
@@ -19,6 +11,12 @@ in cybersecurity and purple teaming.
 - CompTIA A+ Core 1 (220-1201): Passed — 782
 - CompTIA A+ Core 2 (220-1202): In progress
 - Developing practical Linux, networking, and security skills
+
+## Lab Index
+
+| Lab | Topic | Status |
+|---|---|---|
+| 001 | [File System Troubleshooting](labs/001-file-system-troubleshooting.md) | Simulation complete — practical testing pending |
 
 ## Lab Roadmap
 
