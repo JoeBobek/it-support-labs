@@ -17,6 +17,7 @@ in cybersecurity and purple teaming.
 | Lab | Topic | Status |
 |---|---|---|
 | 001 | [File System Troubleshooting](labs/001-file-system-troubleshooting.md) | Simulation complete — practical testing pending |
+| 002 | [VirtualBox Host-Only Connectivity](labs/002-virtualbox-host-only-connectivity.md) | Hands-on test complete |
 
 ## Lab Roadmap
 
